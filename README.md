@@ -45,4 +45,5 @@ Trên Windows PowerShell dùng `.\astar.exe`.
 4 5 6
 0 7 8
 ```
+
 Kết quả: ô trống đi `rr` (sang phải 2 lần), tổng 2 bước.
