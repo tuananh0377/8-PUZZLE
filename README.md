@@ -34,7 +34,7 @@ g++ -O2 -std=c++17 src/astar.cpp -o astar
 g++ -O2 -std=c++17 src/astar_lc.cpp -o astar_lc
 
 ./astar              # nhập từ bàn phím
-./astar sample.txt   # đọc từ tệp
+./astar tests/sample.txt   # đọc từ tệp
 ```
 Trên Windows PowerShell dùng `.\astar.exe`.
 
